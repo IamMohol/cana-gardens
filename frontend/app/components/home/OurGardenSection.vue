@@ -47,7 +47,7 @@
         <div class="feature-col center-image-col">
           <div class="center-image-card">
             <img 
-              src="https://canagardens.co.ke/wp-content/uploads/2022/01/Paradise-Gardens-view.jpeg" 
+              src="/img/custom/Image-521.JPG" 
               alt="Cana Gardens Scenic View" 
             />
             <div class="center-badge">
@@ -95,7 +95,7 @@
 <style scoped>
 .our-garden-section {
   padding: 5.5rem 0;
-  background: #ffffff;
+  background: var(--color-bg-card);
   position: relative;
 }
 
@@ -134,7 +134,7 @@
 .feature-card:hover {
   transform: translateY(-4px);
   box-shadow: var(--shadow-md);
-  background: #ffffff;
+  background: var(--color-bg-card);
   border-color: var(--color-gold-400);
 }
 

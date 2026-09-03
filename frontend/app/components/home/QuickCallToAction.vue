@@ -97,7 +97,7 @@ defineEmits(['open-booking'])
 }
 
 .btn-outline-white:hover {
-  background: #ffffff;
+  background: var(--color-bg-card);
   color: var(--color-primary-900);
 }
 

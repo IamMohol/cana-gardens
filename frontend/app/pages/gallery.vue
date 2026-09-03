@@ -184,7 +184,7 @@ useSeoMeta({
   padding: 0.65rem 1.4rem;
   border-radius: var(--radius-full);
   border: 1px solid var(--color-border);
-  background: #ffffff;
+  background: var(--color-bg-card);
   color: var(--color-primary-900);
   font-size: 0.9rem;
   font-weight: 500;

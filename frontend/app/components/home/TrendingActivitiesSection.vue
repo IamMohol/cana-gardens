@@ -38,7 +38,7 @@
             <div class="cta-card">
               <div 
                 class="cta-bg"
-                style="background-image: url('/img/photo_shoots.png');"
+                style="background-image: url('/img/custom/Image-61.JPG');"
               ></div>
               <div class="cta-overlay"></div>
               <div class="cta-content">
@@ -52,7 +52,7 @@
             <div class="cta-card">
               <div 
                 class="cta-bg"
-                style="background-image: url('https://canagardens.co.ke/wp-content/uploads/elementor/thumbs/Paradise-gardens-birthday--pjhxk76lwcwmjqrb10wjphof2q8kidw03lum6uctjc.jpeg');"
+                style="background-image: url('/img/custom/Image-353.JPG');"
               ></div>
               <div class="cta-overlay"></div>
               <div class="cta-content">
@@ -66,7 +66,7 @@
             <div class="cta-card">
               <div 
                 class="cta-bg"
-                style="background-image: url('https://canagardens.co.ke/wp-content/uploads/elementor/thumbs/Paradise-Gardens-picnic-events1-pjli9zztlw89jvwkw0dzo61bx6tqltr6iseohrrvd4.jpeg');"
+                style="background-image: url('/img/custom/Image-23.JPG');"
               ></div>
               <div class="cta-overlay"></div>
               <div class="cta-content">
@@ -80,7 +80,7 @@
             <div class="cta-card">
               <div 
                 class="cta-bg"
-                style="background-image: url('/img/events_showers.png');"
+                style="background-image: url('/img/custom/Image-41.JPG');"
               ></div>
               <div class="cta-overlay"></div>
               <div class="cta-content">

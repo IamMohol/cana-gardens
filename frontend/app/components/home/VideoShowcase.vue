@@ -41,7 +41,7 @@ const props = withDefaults(
   }>(),
   {
     videoUrl: 'https://canagardens.co.ke/wp-content/uploads/2022/01/Paradise-Garden.mp4',
-    posterUrl: 'https://canagardens.co.ke/wp-content/uploads/2022/01/Paradise-Gardens-scaled.jpg',
+    posterUrl: '/img/custom/Image-100.JPG',
   }
 )
 

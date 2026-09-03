@@ -267,7 +267,7 @@ useSeoMeta({
 }
 
 .contact-form-card {
-  background: #ffffff;
+  background: var(--color-bg-card);
   padding: 2.5rem;
   border-radius: var(--radius-lg);
   box-shadow: var(--shadow-lg);
@@ -329,7 +329,7 @@ useSeoMeta({
 .form-group select:focus,
 .form-group textarea:focus {
   border-color: var(--color-gold-500);
-  background: #ffffff;
+  background: var(--color-bg-card);
 }
 
 .form-success-banner {

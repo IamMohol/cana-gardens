@@ -205,7 +205,7 @@ const resetAndClose = () => {
 }
 
 .modal-card {
-  background: #ffffff;
+  background: var(--color-bg-card);
   width: 100%;
   max-width: 680px;
   border-radius: var(--radius-lg);
@@ -308,7 +308,7 @@ const resetAndClose = () => {
 .form-group select:focus,
 .form-group textarea:focus {
   border-color: var(--color-gold-500);
-  background: #ffffff;
+  background: var(--color-bg-card);
 }
 
 .error-banner {

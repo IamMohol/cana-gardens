@@ -11,22 +11,23 @@
       </div>
 
       <div class="grid-3">
-        <article 
-          v-for="post in posts" 
+        <article
+          v-for="post in posts"
           :key="post.id || post.slug"
           class="blog-card"
         >
           <NuxtLink :to="`/blog/${post.slug}`" class="blog-thumb-link">
             <div class="blog-thumb">
               <img :src="post.cover_image" :alt="post.title" loading="lazy" />
-              <span class="blog-badge">{{ post.category || 'Events' }}</span>
+              <span class="blog-badge">{{ post.category || "Events" }}</span>
             </div>
           </NuxtLink>
 
           <div class="blog-body">
             <div class="blog-meta">
               <span class="meta-date">
-                <i class="far fa-calendar-alt"></i> {{ formatDate(post.published_at) }}
+                <i class="far fa-calendar-alt"></i>
+                {{ formatDate(post.published_at) }}
               </span>
               <span v-if="post.read_time" class="meta-read">
                 <i class="far fa-clock"></i> {{ post.read_time }}
@@ -60,71 +61,81 @@
 <script setup lang="ts">
 const props = defineProps<{
   posts?: Array<{
-    id?: number
-    title: string
-    slug: string
-    cover_image: string
-    excerpt: string
-    category?: string
-    published_at: string
-    read_time?: string
-  }>
-}>()
+    id?: number;
+    title: string;
+    slug: string;
+    cover_image: string;
+    excerpt: string;
+    category?: string;
+    published_at: string;
+    read_time?: string;
+  }>;
+}>();
 
 const defaultPosts = [
   {
     id: 1,
-    title: 'Mother’s Day Celebration at Cana Gardens Nairobi',
-    slug: 'mothers-day-celebration-at-paradise-gardens-nairobi',
-    cover_image: 'https://canagardens.co.ke/wp-content/uploads/2026/05/WhatsApp-Image-2026-05-10-at-10.31.32-AM-768x1087.jpeg',
-    excerpt: 'Mother’s Day is a time to slow down and appreciate the women who give so much to our families. Celebrate in lush botanical serenity.',
-    category: 'Celebrations',
-    published_at: '2026-05-10',
-    read_time: '2 min read',
+    title: "Mother’s Day Celebration at Cana Gardens Nairobi",
+    slug: "mothers-day-celebration-at-paradise-gardens-nairobi",
+    cover_image: "/img/custom/Image-112.JPG",
+    excerpt:
+      "Mother’s Day is a time to slow down and appreciate the women who give so much to our families. Celebrate in lush botanical serenity.",
+    category: "Celebrations",
+    published_at: "2026-05-10",
+    read_time: "2 min read",
   },
   {
     id: 2,
-    title: 'Party Events at Cana Gardens',
-    slug: 'party-events-at-paradise-gardens',
-    cover_image: 'https://canagardens.co.ke/wp-content/uploads/2026/04/53e2d78e-1e7f-40ed-bab8-115dbf735a53-1-768x576.jpg',
-    excerpt: 'Planning a party in Nairobi starts with one key decision: the venue. Discover why open lawns and ambient lighting create unmatched vibes.',
-    category: 'Parties',
-    published_at: '2026-04-09',
-    read_time: '3 min read',
+    title: "Party Events at Cana Gardens",
+    slug: "party-events-at-paradise-gardens",
+    cover_image: "/img/custom/Oaks_Academy_Party_Event_2.JPG",
+    excerpt:
+      "Planning a party in Nairobi starts with one key decision: the venue. Discover why open lawns and ambient lighting create unmatched vibes.",
+    category: "Parties",
+    published_at: "2026-04-09",
+    read_time: "3 min read",
   },
   {
     id: 3,
-    title: 'Old School & Vibe Brunch: A Successful Easter Event at Cana Gardens',
-    slug: 'old-school-vibe-brunch-nairobi-a-successful-easter-event-at-paradise-gardens',
-    cover_image: 'https://canagardens.co.ke/wp-content/uploads/2026/04/867d0ffc-6028-4dde-816f-07b0aed8ff14-768x895.jpg',
-    excerpt: 'A review of the Old School & Vibe Brunch Event Easter brought great energy to Nairobi, and Cana Gardens was the destination of choice.',
-    category: 'Music & Brunch',
-    published_at: '2026-04-08',
-    read_time: '4 min read',
+    title:
+      "Old School & Vibe Brunch: A Successful Easter Event at Cana Gardens",
+    slug: "old-school-vibe-brunch-nairobi-a-successful-easter-event-at-paradise-gardens",
+    cover_image: "/img/custom/Image-399.JPG",
+    excerpt:
+      "A review of the Old School & Vibe Brunch Event Easter brought great energy to Nairobi, and Cana Gardens was the destination of choice.",
+    category: "Music & Brunch",
+    published_at: "2026-04-08",
+    read_time: "4 min read",
   },
-]
+];
 
-const posts = computed(() => props.posts && props.posts.length > 0 ? props.posts : defaultPosts)
+const posts = computed(() =>
+  props.posts && props.posts.length > 0 ? props.posts : defaultPosts,
+);
 
 const formatDate = (dateStr: string) => {
-  if (!dateStr) return ''
+  if (!dateStr) return "";
   try {
-    const d = new Date(dateStr)
-    return d.toLocaleDateString('en-US', { month: 'long', day: 'numeric', year: 'numeric' })
+    const d = new Date(dateStr);
+    return d.toLocaleDateString("en-US", {
+      month: "long",
+      day: "numeric",
+      year: "numeric",
+    });
   } catch (e) {
-    return dateStr
+    return dateStr;
   }
-}
+};
 </script>
 
 <style scoped>
 .blog-section {
   padding: 5.5rem 0;
-  background: #ffffff;
+  background: var(--color-bg-card);
 }
 
 .blog-card {
-  background: #ffffff;
+  background: var(--color-bg-card);
   border-radius: var(--radius-md);
   overflow: hidden;
   box-shadow: var(--shadow-sm);

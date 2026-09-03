@@ -2,6 +2,10 @@
 export default defineNuxtConfig({
   compatibilityDate: '2025-07-15',
   devtools: { enabled: false },
+  srcDir: 'app/',
+  dir: {
+    public: '../public'
+  },
 
   app: {
     head: {
@@ -43,7 +47,7 @@ export default defineNuxtConfig({
         {
           rel: 'stylesheet',
           href:
-            'https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700&family=Gilda+Display&family=Outfit:wght@300;400;500;600;700&family=Sacramento&display=swap',
+            'https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Sacramento&display=swap',
         },
         {
           rel: 'stylesheet',

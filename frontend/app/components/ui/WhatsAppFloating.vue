@@ -140,7 +140,7 @@ const sendWhatsApp = () => {
   bottom: 80px;
   right: 0;
   width: 320px;
-  background: #ffffff;
+  background: var(--color-bg-card);
   border-radius: var(--radius-lg);
   overflow: hidden;
   box-shadow: var(--shadow-lg);
@@ -195,7 +195,7 @@ const sendWhatsApp = () => {
 }
 
 .message-bubble {
-  background: #ffffff;
+  background: var(--color-bg-card);
   padding: 0.8rem 1rem;
   border-radius: 0 12px 12px 12px;
   box-shadow: var(--shadow-sm);
@@ -215,7 +215,7 @@ const sendWhatsApp = () => {
 .popup-footer {
   display: flex;
   padding: 0.75rem 1rem;
-  background: #ffffff;
+  background: var(--color-bg-card);
   border-top: 1px solid var(--color-border);
   gap: 0.5rem;
 }

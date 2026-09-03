@@ -2,8 +2,15 @@
   <footer class="site-footer">
     <!-- Asymmetrical Wave Top Divider -->
     <div class="footer-divider-top">
-      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 100" preserveAspectRatio="none">
-        <path class="footer-shape-fill" d="M0,0c0,0,0,6,0,6.7c0,18,240.2,93.6,615.2,92.6C989.8,98.5,1000,25,1000,6.7c0-0.7,0-6.7,0-6.7H0z"/>
+      <svg
+        xmlns="http://www.w3.org/2000/svg"
+        viewBox="0 0 1000 100"
+        preserveAspectRatio="none"
+      >
+        <path
+          class="footer-shape-fill"
+          d="M0,0c0,0,0,6,0,6.7c0,18,240.2,93.6,615.2,92.6C989.8,98.5,1000,25,1000,6.7c0-0.7,0-6.7,0-6.7H0z"
+        />
       </svg>
     </div>
 
@@ -12,11 +19,12 @@
         <!-- Col 1: Brand & Bio -->
         <div class="footer-col brand-col">
           <div class="footer-brand">
-            <h3 class="footer-logo-title">Cana Gardens</h3>
-            <span class="footer-logo-sub">Countryside Events Venue</span>
+            <img src="/img/logo/logo-main.svg" alt="Cana Gardens Logo" class="footer-logo-img" />
           </div>
           <p class="footer-bio">
-            A multiple award-winning events venue located only 10KM from Nairobi off Kiambu Road. Known for lush rolling lawns, tranquil waters, and timeless memories.
+            A multiple award-winning events venue located only 10KM from Nairobi
+            off Kiambu Road. Known for lush rolling lawns, tranquil waters, and
+            timeless memories.
           </p>
         </div>
 
@@ -26,7 +34,11 @@
             <div class="icon-wrap"><i class="far fa-clock"></i></div>
             <div>
               <h4 class="col-title">Opening Hours</h4>
-              <p class="col-text">{{ appConfig.contact.daysOpen }}<br/><strong>{{ appConfig.contact.openingHours }}</strong></p>
+              <p class="col-text">
+                {{ appConfig.contact.daysOpen }}<br /><strong>{{
+                  appConfig.contact.openingHours
+                }}</strong>
+              </p>
               <span class="sub-badge">Viewing: 7am - 6pm</span>
             </div>
           </div>
@@ -39,8 +51,13 @@
             <div>
               <h4 class="col-title">Direct Phone</h4>
               <p class="col-text">
-                <a :href="`tel:${appConfig.contact.phoneLink}`">{{ appConfig.contact.phone }}</a><br/>
-                <a :href="`tel:${appConfig.contact.secondaryPhoneLink}`">{{ appConfig.contact.secondaryPhone }}</a>
+                <a :href="`tel:${appConfig.contact.phoneLink}`">{{
+                  appConfig.contact.phone
+                }}</a
+                ><br />
+                <a :href="`tel:${appConfig.contact.secondaryPhoneLink}`">{{
+                  appConfig.contact.secondaryPhone
+                }}</a>
               </p>
             </div>
           </div>
@@ -63,32 +80,53 @@
         <div class="footer-col social-col">
           <h4 class="col-title">Connect With Us</h4>
           <div class="social-icon-row">
-            <a :href="appConfig.contact.facebook" target="_blank" rel="noopener" aria-label="Facebook">
+            <a
+              :href="appConfig.contact.facebook"
+              target="_blank"
+              rel="noopener"
+              aria-label="Facebook"
+            >
               <i class="fab fa-facebook-f"></i>
             </a>
-            <a :href="appConfig.contact.instagram" target="_blank" rel="noopener" aria-label="Instagram">
+            <a
+              :href="appConfig.contact.instagram"
+              target="_blank"
+              rel="noopener"
+              aria-label="Instagram"
+            >
               <i class="fab fa-instagram"></i>
             </a>
-            <a :href="`https://wa.me/${appConfig.contact.phoneLink}`" target="_blank" rel="noopener" aria-label="WhatsApp">
+            <a
+              :href="`https://wa.me/${appConfig.contact.phoneLink}`"
+              target="_blank"
+              rel="noopener"
+              aria-label="WhatsApp"
+            >
               <i class="fab fa-whatsapp"></i>
             </a>
           </div>
-          <button @click="$emit('open-booking')" class="btn btn-gold btn-sm" style="margin-top: 1rem;">
+          <button
+            @click="$emit('open-booking')"
+            class="btn btn-gold btn-sm"
+            style="margin-top: 1rem"
+          >
             Request Quote
           </button>
         </div>
       </div>
 
       <div class="footer-bottom">
-        <p>© {{ new Date().getFullYear() }} Cana Gardens, Inc. All rights reserved. Rebuilt with Nuxt 3 &amp; Django.</p>
+        <p>
+          © {{ new Date().getFullYear() }} Miwa Dev Box. All rights reserved.
+        </p>
       </div>
     </div>
   </footer>
 </template>
 
 <script setup lang="ts">
-const appConfig = useAppConfig()
-defineEmits(['open-booking'])
+const appConfig = useAppConfig();
+defineEmits(["open-booking"]);
 </script>
 
 <style scoped>
@@ -138,18 +176,13 @@ defineEmits(['open-booking'])
   margin-bottom: 1rem;
 }
 
-.footer-logo-title {
-  color: var(--color-gold-300);
-  font-size: 1.6rem;
-  font-weight: 700;
-  line-height: 1.1;
-}
-
-.footer-logo-sub {
-  font-size: 0.75rem;
-  color: rgba(255, 255, 255, 0.6);
-  text-transform: uppercase;
-  letter-spacing: 0.15em;
+.footer-logo-img {
+  height: 65px; /* Adjust as needed */
+  width: auto;
+  display: block;
+  /* Make the logo white to contrast against the dark background */
+  filter: brightness(0) invert(1); 
+  opacity: 0.9;
 }
 
 .footer-bio {

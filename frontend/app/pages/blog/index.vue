@@ -66,7 +66,7 @@ const defaultPosts = [
     id: 1,
     title: 'Mother’s Day Celebration at Cana Gardens Nairobi',
     slug: 'mothers-day-celebration-at-paradise-gardens-nairobi',
-    cover_image: 'https://canagardens.co.ke/wp-content/uploads/2026/05/WhatsApp-Image-2026-05-10-at-10.31.32-AM-768x1087.jpeg',
+    cover_image: '/img/blog_mothers_day.png',
     excerpt: 'Mother’s Day is a time to slow down and appreciate the women who give so much to our families. Celebrate in lush botanical serenity.',
     category: 'Celebrations',
     published_at: '2026-05-10',
@@ -76,7 +76,7 @@ const defaultPosts = [
     id: 2,
     title: 'Party Events at Cana Gardens',
     slug: 'party-events-at-paradise-gardens',
-    cover_image: 'https://canagardens.co.ke/wp-content/uploads/2026/04/53e2d78e-1e7f-40ed-bab8-115dbf735a53-1-768x576.jpg',
+    cover_image: '/img/blog_party_event.png',
     excerpt: 'Planning a party in Nairobi starts with one key decision: the venue. Discover why open lawns and ambient lighting create unmatched vibes.',
     category: 'Parties',
     published_at: '2026-04-09',
@@ -86,7 +86,7 @@ const defaultPosts = [
     id: 3,
     title: 'Old School & Vibe Brunch: A Successful Easter Event at Cana Gardens',
     slug: 'old-school-vibe-brunch-nairobi-a-successful-easter-event-at-paradise-gardens',
-    cover_image: 'https://canagardens.co.ke/wp-content/uploads/2026/04/867d0ffc-6028-4dde-816f-07b0aed8ff14-768x895.jpg',
+    cover_image: '/img/blog_brunch.png',
     excerpt: 'A review of the Old School & Vibe Brunch Event Easter brought great energy to Nairobi, and Cana Gardens was the destination of choice.',
     category: 'Music & Brunch',
     published_at: '2026-04-08',
@@ -153,7 +153,7 @@ useSeoMeta({
 }
 
 .blog-card {
-  background: #ffffff;
+  background: var(--color-bg-card);
   border-radius: var(--radius-md);
   overflow: hidden;
   box-shadow: var(--shadow-sm);

@@ -55,7 +55,7 @@ useSeoMeta({
   description: 'Cana Gardens is a stunning countryside wedding venue located only 10KM from Nairobi. Lush gardens, floating deck, 400-car parking, and panoramic water views.',
   ogTitle: 'Welcome To Cana Gardens | Countryside Weddings & Events off Kiambu Rd',
   ogDescription: 'The stunning country side wedding venue you thought you would never find. Located only 10KM from Nairobi, the views are breathtaking.',
-  ogImage: 'https://canagardens.co.ke/wp-content/uploads/2022/01/Paradise-Gardens-view.jpeg',
+  ogImage: 'https://canagardens.co.ke/img/custom/Image-521.JPG',
   ogUrl: 'https://canagardens.co.ke/',
   twitterCard: 'summary_large_image',
 })

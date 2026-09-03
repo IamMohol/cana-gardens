@@ -15,7 +15,7 @@
         <div class="grid-2 align-center">
           <div class="story-image-wrap">
             <img 
-              src="https://canagardens.co.ke/wp-content/uploads/2022/01/Paradise-Gardens-view.jpeg" 
+              src="/img/garden_view.png" 
               alt="Cana Gardens Countryside Grounds"
               class="rounded-image" 
             />
